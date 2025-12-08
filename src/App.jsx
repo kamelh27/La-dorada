@@ -25,11 +25,11 @@ export default function App() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-3">
               <img src={logoUrl}
-                alt="La Dorada Logo"
+                alt="El Dorado Logo"
                 className='W-12 h-12 object-contain'
               />
 
-              <span className="text-2xl font-bold text-yellow-400 tracking-wider">LA DORADA</span>
+              <span className="text-2xl font-bold text-yellow-400 tracking-wider">El Dorado</span>
             </div>
 
             {/* Desktop Menu */}
@@ -85,12 +85,12 @@ export default function App() {
         <div className="relative z-10 text-center px-4 max-w-5xl">
           <div className="mb-8 flex justify-center">
             <img src={logoUrl}
-              alt="La Dorada Logo"
+              alt="El Dorado Logo"
               className='w-48 h-48 object-contain drop-shadow-2xl transform hover:scale-110 transition-transform'
             />
           </div>
           <h1 className="text-7xl md:text-8xl font-bold mb-6 text-transparent bg-clip-text bg-linear-to-r from-yellow-200 via-yellow-400 to-amber-500 animate-pulse">
-            LA DORADA
+            El Dorado
           </h1>
           <p className="text-2xl md:text-3xl mb-8 text-amber-200 font-light tracking-wide">
             Una aventura épica en busca del oro legendario
@@ -121,7 +121,7 @@ export default function App() {
             <div className="bg-amber-800/40 backdrop-blur-sm p-8 rounded-2xl border-2 border-yellow-600/50 shadow-xl hover:shadow-2xl transition-shadow">
               <h3 className="text-3xl font-bold mb-4 text-yellow-300">Exploración</h3>
               <p className="text-amber-100 leading-relaxed text-lg">
-                Recorre vastos territorios llenos de secretos ocultos, desde densas selvas tropicales hasta antiguas ruinas precolombinas. Cada rincón guarda pistas sobre la ubicación de La Dorada, la ciudad de oro perdida.
+                Recorre vastos territorios llenos de secretos ocultos, desde densas selvas tropicales hasta antiguas ruinas precolombinas. Cada rincón guarda pistas sobre la ubicación de El Dorado, la ciudad de oro perdida.
               </p>
             </div>
 
@@ -185,9 +185,9 @@ export default function App() {
                 G
               </div>
               <h3 className="text-4xl font-bold mb-4 text-yellow-300 text-center">El Guerrero</h3>
-              <p className="text-lg text-yellow-400 text-center mb-6 italic">Protector de La Dorada</p>
+              <p className="text-lg text-yellow-400 text-center mb-6 italic">Protector de El Dorado</p>
               <p className="text-amber-100 leading-relaxed text-lg text-center">
-                Un valiente guerrero cuya misión ancestral es proteger los secretos de La Dorada de aquellos que buscan saquear sus tesoros. Entrenado desde joven en las artes del combate y en el conocimiento de las antiguas tradiciones, porta las armas sagradas de sus antepasados y posee una determinación inquebrantable para cumplir su deber.
+                Un valiente guerrero cuya misión ancestral es proteger los secretos de El Dorado de aquellos que buscan saquear sus tesoros. Entrenado desde joven en las artes del combate y en el conocimiento de las antiguas tradiciones, porta las armas sagradas de sus antepasados y posee una determinación inquebrantable para cumplir su deber.
               </p>
 
               <div className="mt-8 pt-6 border-t border-yellow-600/30">
@@ -221,16 +221,16 @@ export default function App() {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-5xl font-bold mb-12 text-center text-yellow-400 flex items-center justify-center space-x-4">
             <BookOpen size={48} />
-            <span>El Universo de La Dorada</span>
+            <span>El Universo de El Dorado</span>
           </h2>
 
           <div className="bg-amber-800/40 backdrop-blur-sm p-10 rounded-2xl border-2 border-yellow-600/50 shadow-2xl mb-8">
             <h3 className="text-3xl font-bold mb-6 text-yellow-300">La Leyenda</h3>
             <p className="text-amber-100 leading-relaxed text-lg mb-4">
-              Durante siglos, exploradores y conquistadores han buscado la mítica ciudad de oro conocida como El Dorado. Pero pocos saben que La Dorada no es simplemente una ciudad cubierta de oro, sino el corazón espiritual de una civilización ancestral que dominó artes místicas y tecnologías avanzadas para su época.
+              Durante siglos, exploradores y conquistadores han buscado la mítica ciudad de oro conocida como El Dorado. Pero pocos saben que El Dorado no es simplemente una ciudad cubierta de oro, sino el corazón espiritual de una civilización ancestral que dominó artes místicas y tecnologías avanzadas para su época.
             </p>
             <p className="text-amber-100 leading-relaxed text-lg">
-              El oro de La Dorada no era solo riqueza material, sino la manifestación física de la energía vital del mundo, canalizada y custodiada por los antiguos sacerdotes. Cuando la civilización cayó ante invasores extranjeros, los últimos guardianes ocultaron la ciudad y sus secretos, dejando solo fragmentos de mapas y profecías para aquellos dignos de encontrarla.
+              El oro de El Dorado no era solo riqueza material, sino la manifestación física de la energía vital del mundo, canalizada y custodiada por los antiguos sacerdotes. Cuando la civilización cayó ante invasores extranjeros, los últimos guardianes ocultaron la ciudad y sus secretos, dejando solo fragmentos de mapas y profecías para aquellos dignos de encontrarla.
             </p>
           </div>
 
@@ -245,7 +245,7 @@ export default function App() {
             <div className="bg-linear-to-br from-amber-800/40 to-amber-900/40 backdrop-blur-sm p-8 rounded-2xl border-2 border-yellow-600/50">
               <h3 className="text-2xl font-bold mb-4 text-yellow-300">Los Conflictos</h3>
               <p className="text-amber-100 leading-relaxed">
-                Diversos grupos compiten por el control de La Dorada: arqueólogos idealistas, cazatesoros sin moral, descendientes de los guardianes y potencias coloniales. Cada uno con sus propios motivos y métodos.
+                Diversos grupos compiten por el control de El Dorado: arqueólogos idealistas, cazatesoros sin moral, descendientes de los guardianes y potencias coloniales. Cada uno con sus propios motivos y métodos.
               </p>
             </div>
           </div>
@@ -262,7 +262,7 @@ export default function App() {
 
           <div className="bg-amber-800/40 backdrop-blur-sm p-12 rounded-3xl border-2 border-yellow-600/50 shadow-2xl">
             <p className="text-2xl text-amber-100 mb-8 leading-relaxed">
-              Experimenta la aventura de primera mano. Juega la demo y descubre los primeros secretos de La Dorada.
+              Experimenta la aventura de primera mano. Juega la demo y descubre los primeros secretos de El Dorado.
             </p>
 
             <div className="space-y-6">
@@ -390,7 +390,7 @@ export default function App() {
 
           <div className="mt-12 text-center text-amber-300">
             <p className="text-xl mb-4">Agradecimientos especiales a todos los que han apoyado este proyecto</p>
-            <p className="text-lg">© 2024 La Dorada Game Studio. Todos los derechos reservados.</p>
+            <p className="text-lg">© 2024 El Dorado Game Studio. Todos los derechos reservados.</p>
           </div>
         </div>
       </section>
