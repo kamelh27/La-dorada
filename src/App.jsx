@@ -6,7 +6,7 @@ export default function App() {
   const [activeSection, setActiveSection] = useState('inicio');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const logoUrl = "./src/assets/LOGO_LA_DORADA.png";
+  const logoUrl = "/src/assets/LOGO_LA_DORADA.png";
 
   const scrollToSection = (section) => {
     setActiveSection(section);
