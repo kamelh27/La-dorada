@@ -1,12 +1,12 @@
 import './App.css'
 import React, { useState } from 'react';
 import { ChevronDown, Play, Users, BookOpen, Download, Menu, X } from 'lucide-react';
+import logoUrl from './assets/LOGO_LA_DORADA.png'
 
 export default function App() {
   const [activeSection, setActiveSection] = useState('inicio');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const logoUrl = "/src/assets/LOGO_LA_DORADA.png";
 
   const scrollToSection = (section) => {
     setActiveSection(section);
